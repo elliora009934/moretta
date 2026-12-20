@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЖК "Оазис"</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="stylesheet" href="./css/media.css">
+
+
+    <link rel="icon" type="image/x-icon" href="./img/icons/favicon.ico">
+</head>
+
+<body>
+
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-nav">
+                <img src="./img/logo-moretta.svg" alt="Логотип" class="logo">
+
+                <input type="checkbox" id="nav-toggle" class="nav-toggle">
+
+                <label for="nav-toggle" class="burger" aria-label="Открыть меню">
+                    <span></span>
+                </label>
+
+                <nav>
+                    <ul class="menu">
+                        <li><a href="#about-us">О нас</a></li>
+                        <li><a href="#layouts">Планировки</a></li>
+                        <li><a href="#reviews">Отзывы</a></li>
+                        <li><a href="#contacts">Контакты</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <h1 class="header-title">ЖК «Оазис»: жизнь у моря в гармонии с природой</h1>
+
+            <p class="header-promo">Архитектура, вдохновленная субтропиками. Пространство, где каждый день — это отпуск.
+            </p>
+
+            <a href="#form" class="header-btn">
+                Подобрать квартиру
+                <img src="./img/arrow-header.svg" alt="" class="btn-arrow">
+            </a>
+
+            <div class="header-row">
+                <div class="header-promo-block">
+                    <span class="lower">До моря</span>
+                    <span class="upper">7 минут пешком</span>
+                </div>
+
+                <div class="header-promo-block">
+                    <span class="upper">IV кв. 2027 г.</span>
+                    <span class="lower">Сдача ЖК</span>
+                </div>
+
+                <div class="header-promo-block">
+                    <span class="lower">Квартиры от</span>
+                    <span class="upper">4,9 млн ₽</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- О НАС -->
+        <section class="about-us" id="about-us">
+            <div class="container">
+                <h2 class="title-about-us">Почему выбирают именно нас:</h2>
+
+                <div class="flex-about-us">
+                    <img src="./img/img-about-us.jpg" srcset="./img/img-about-us@2x.jpg 2x" alt="Наш офис"
+                        class="img-about-us">
+
+                    <div class="abt-s">
+                        <div class="about-us-promo-block">
+                            <p class="upper">Надёжность, проверенная временем</p>
+                            <p class="lower">Более 10 лет на рынке Сочи: десятки реализованных проектов, тысячи
+                                довольных семей и прозрачная история строительства.</p>
+                        </div>
+
+                        <div class="about-us-promo-block">
+                            <p class="upper">Качество без компромиссов</p>
+                            <p class="lower">Используем сертифицированные материалы, работаем с проверенными
+                                подрядчиками и строго контролируем каждый этап строительства.</p>
+                        </div>
+
+                        <div class="about-us-promo-block">
+                            <p class="upper">Строим для людей</p>
+                            <p class="lower">Каждый проект «Моретты» начинается с изучения потребностей будущих жителей:
+                                мы продумываем сценарии жизни, чтобы в квартирах было удобно всем — от детей до пожилых
+                                людей.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ФОРМА-КВИЗ -->
+        <section class="form-flat">
+            <div class="container">
+                <h2 class="title-form-flat">Подберите квартиру за 1 минуту</h2>
+
+                <form action="#" method="post" class="quiz-form" id="form">
+                    <input type="radio" name="step" id="step1" checked class="step-radio">
+                    <input type="radio" name="step" id="step2" class="step-radio">
+                    <input type="radio" name="step" id="step3" class="step-radio">
+                    <input type="radio" name="step" id="step4" class="step-radio">
+                    <input type="radio" name="step" id="step5" class="step-radio">
+
+                    <div class="quiz-container">
+                        <div class="quiz-left">
+                            <div class="progress-section">
+                                <span class="progress-text">
+                                    <span class="text-step-1">Вопрос 1 из 5</span>
+                                    <span class="text-step-2">Вопрос 2 из 5</span>
+                                    <span class="text-step-3">Вопрос 3 из 5</span>
+                                    <span class="text-step-4">Вопрос 4 из 5</span>
+                                    <span class="text-step-5">Вопрос 5 из 5</span>
+                                </span>
+                                <div class="progress-bar">
+                                    <div class="progress-fill"></div>
+                                </div>
+                            </div>
+
+                            <!-- Шаг 1 -->
+                            <div class="step-content step-1-content">
+                                <h3 class="question-title">Какую квартиру вы хотите?</h3>
+
+                                <div class="options-grid">
+                                    <label class="option-card">
+                                        <input type="radio" name="apartment_type" value="studio">
+                                        <span class="option-text">Студия</span>
+                                        <span class="custom-radio"></span>
+                                    </label>
+
+                                    <label class="option-card">
+                                        <input type="radio" name="apartment_type" value="1-room">
+                                        <span class="option-text">Однокомнатная</span>
+                                        <span class="custom-radio"></span>
+                                    </label>
+
+                                    <label class="option-card">
+                                        <input type="radio" name="apartment_type" value="2-room">
+                                        <span class="option-text">Двухкомнатная</span>
+                                        <span class="custom-radio"></span>
+                                    </label>
+
+                                    <label class="option-card">
+                                        <input type="radio" name="apartment_type" value="3-room">
+                                        <span class="option-text">Трехкомнатная</span>
+                                        <span class="custom-radio"></span>
+                                    </label>
+                                </div>
+
+                                <div class="form-footer">
+                                    <label for="step2" class="btn-next">
+                                        Далее
+                                        <img class="btn-ar" src="./img/arrow-form-forward.svg" alt="Далее">
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- Шаг 2 -->
+                            <div class="step-content step-2-content">
+                                <h3 class="question-title">Какой у вас бюджет?</h3>
+
+                                <div class="options-grid">
+                                    <label class="option-card">
+                                        <input type="radio" name="budget" value="low">
+                                        <span class="option-text">До 5 млн ₽</span>
+                                        <span class="custom-radio"></span>
+                                    </label>
+
+                                    <label class="option-card">
+                                        <input type="radio" name="budget" value="middle">
+                                        <span class="option-text">От 5 до 10 млн ₽</span>
+                                        <span class="custom-radio"></span>
+                                    </label>
+
+                                    <label class="option-card">
+                                        <input type="radio" name="budget" value="high">
+                                        <span class="option-text">От 10 млн ₽</span>
+                                        <span class="custom-radio"></span>
+                                    </label>
+                                </div>
+
+                                <div class="form-footer">
+                                    <label for="step1" class="btn-back">Назад</label>
+                                    <label for="step3" class="btn-next">
+                                        Далее
+                                        <img class="btn-ar" src="./img/arrow-form-forward.svg" alt="Далее">
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- Шаг 3 -->
+                            <div class="step-content step-3-content">
+                                <h3 class="question-title">Когда планируете покупку?</h3>
+
+                                <div class="options-grid">
+                                    <label class="option-card">
+                                        <input type="radio" name="time" value="now">
+                                        <span class="option-text">В ближайший месяц</span>
+                                        <span class="custom-radio"></span>
+                                    </label>
+
+                                    <label class="option-card">
+                                        <input type="radio" name="time" value="later">
+                                        <span class="option-text">В течение года</span>
+                                        <span class="custom-radio"></span>
+                                    </label>
+                                </div>
+
+                                <div class="form-footer">
+                                    <label for="step2" class="btn-back">Назад</label>
+                                    <label for="step4" class="btn-next">
+                                        Далее
+                                        <img class="btn-ar" src="./img/arrow-form-forward.svg" alt="Далее">
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- Шаг 4 -->
+                            <div class="step-content step-4-content">
+                                <h3 class="question-title">Как планируете оплачивать покупку?</h3>
+
+                                <div class="options-grid">
+                                    <label class="option-card">
+                                        <input type="radio" name="payment" value="mortgage">
+                                        <span class="option-text">Ипотека</span>
+                                        <span class="custom-radio"></span>
+                                    </label>
+
+                                    <label class="option-card">
+                                        <input type="radio" name="payment" value="cash">
+                                        <span class="option-text">100% оплата</span>
+                                        <span class="custom-radio"></span>
+                                    </label>
+
+                                    <label class="option-card">
+                                        <input type="radio" name="payment" value="installment">
+                                        <span class="option-text">Рассрочка</span>
+                                        <span class="custom-radio"></span>
+                                    </label>
+
+                                    <label class="option-card">
+                                        <input type="radio" name="payment" value="consult">
+                                        <span class="option-text">Нужна консультация</span>
+                                        <span class="custom-radio"></span>
+                                    </label>
+                                </div>
+
+                                <div class="form-footer">
+                                    <label for="step3" class="btn-back">Назад</label>
+                                    <label for="step5" class="btn-next">
+                                        Далее
+                                        <img class="btn-ar" src="./img/arrow-form-forward.svg" alt="Далее">
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- Шаг 5 -->
+                            <div class="step-content step-5-content">
+                                <h3 class="question-title">Отлично! Куда отправить подборку?</h3>
+                                <p class="step-description">Оставьте контакты, и мы пришлем варианты, которые идеально
+                                    подходят под ваши параметры.</p>
+
+                                <div class="contact-form">
+                                    <div class="input-container">
+                                        <input type="text" name="name" placeholder="Ваше имя" required
+                                            class="input-field">
+                                        <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required
+                                            class="input-field">
+                                    </div>
+                                    <label class="checkbox-agreement">
+                                        <input type="checkbox" required>
+                                        <span class="custom-checkbox"></span>
+                                        <span class="agreement-text">Согласие на обработку персональных данных</span>
+                                    </label>
+                                </div>
+
+                                <div class="form-footer">
+                                    <label for="step4" class="btn-back">Назад</label>
+                                    <button type="submit" class="btn-next">Получить подборку</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Правая часть -->
+                        <div class="quiz-right">
+                            <h3 class="info-title">После теста вы получите</h3>
+                            <div class="info-box">
+                                <h4>Стоимость квартиры и платёж</h4>
+                                <p>по ипотеке 10% под вашу площадь</p>
+                            </div>
+                            <div class="info-box">
+                                <h4>3 планировки под бюджет</h4>
+                                <p>с готовыми решениями ремонта</p>
+                            </div>
+                            <div class="info-box">
+                                <h4>+1 подарок на выбор</h4>
+                                <p>отделка white box или машино-место на подземной парковке</p>
+                            </div>
+                            <div class="info-footer">
+                                <p class="callback-text">Перезвоним с этого номера - сохраните его:</p>
+                                <p class="phone-number">+7 (XXX) XXX-XX-XX</p>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- ПЛАНИРОВКИ -->
+        <section class="layouts" id="layouts">
+            <div class="container">
+                <div class="layouts-header">
+                    <h2 class="title-layouts">Доступные планировки</h2>
+                    <p>Выберите подходящую квартиру именно для Вас</p>
+
+                    <!-- <div class="header-arrows">
+                        <button class="arrow-btn" aria-label="Назад">
+                            <img src="./img/arrow-form-back.svg" alt="">
+                        </button>
+                        <button class="arrow-btn" aria-label="Вперед">
+                            <img src="./img/arrow-form-forward.svg" alt="">
+                        </button>
+                    </div> -->
+                </div>
+
+                <div class="card-slider">
+                    <div class="layout-card">
+                        <div class="card-image-wrapper">
+                            <img src="./img/layout-stud.jpg" alt="Планировка Студия">
+                        </div>
+                        <div class="card-block">
+                            <h4 class="card-title">Студия</h4>
+                            <p class="card-details">21м² от 4 900 000 ₽</p>
+                            <button class="btn-more">
+                                Подробнее <img src="./img/arrow-layout.svg" alt="arrow" class="arrow-layout">
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="layout-card">
+                        <div class="card-image-wrapper">
+                            <img src="./img/layout-1-room_1.jpg" alt="Планировка Однокомнатная">
+                        </div>
+                        <div class="card-block">
+                            <h4 class="card-title">Однокомнатная</h4>
+                            <p class="card-details">33м² от 7 700 000 ₽</p>
+                            <button class="btn-more">
+                                Подробнее <img src="./img/arrow-layout.svg" alt="arrow" class="arrow-layout">
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="layout-card">
+                        <div class="card-image-wrapper">
+                            <img src="./img/layout-1-room_2.jpg" alt="Планировка Однокомнатная">
+                        </div>
+                        <div class="card-block">
+                            <h4 class="card-title">Однокомнатная</h4>
+                            <p class="card-details">36м² от 8 400 000 ₽</p>
+                            <button class="btn-more">
+                                Подробнее <img src="./img/arrow-layout.svg" alt="arrow" class="arrow-layout">
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="layout-card">
+                        <div class="card-image-wrapper">
+                            <img src="./img/layout-2-room.jpg" alt="Планировка Двухкомнатная">
+                        </div>
+                        <div class="card-block">
+                            <h4 class="card-title">Двухкомнатная</h4>
+                            <p class="card-details">55м² от 12 800 000 ₽</p>
+                            <button class="btn-more">
+                                Подробнее <img src="./img/arrow-layout.svg" alt="arrow" class="arrow-layout">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ОТЗЫВЫ -->
+        <section class="reviews" id="reviews">
+            <div class="container">
+                <h2 class="title-reviews">Отзывы</h2>
+
+                <div class="reviews-wrapper">
+                    <article class="review-card">
+                        <div class="review-header">
+                            <div class="stars"><img src="./img/rating.svg" alt="stars" class="rating"></div>
+                            <span class="complex-name">отзыв на ЖК «Лагуна»</span>
+                        </div>
+                        <h3 class="reviewer-name">Светлана</h3>
+                        <p class="review-text">
+                            Хороший жк, стильный, красивый внутренний двор без машин! Только большая современная детская
+                            площадка. Первые этажи жилые, никаких магазинов и тп (по крайней мере на данный момент).
+                            Красивая зеленая территория, много разнообразных растений. Спасибо за ваш труд!
+                        </p>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-header">
+                            <div class="stars"><img src="./img/rating.svg" alt="stars" class="rating"></div>
+                            <span class="complex-name">отзыв на ЖК «Притяжение»</span>
+                        </div>
+                        <h3 class="reviewer-name">Вячеслав</h3>
+                        <p class="review-text">
+                            Отличный дом, хорошая планировка квартир. Спокойный, тихий район.
+                        </p>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-header">
+                            <div class="stars"><img src="./img/rating.svg" alt="stars" class="rating"></div>
+                            <span class="complex-name">отзыв на ЖК «Жемчужина»</span>
+                        </div>
+                        <h3 class="reviewer-name">Анастасия</h3>
+                        <p class="review-text">
+                            ЖК просто супер! Спальный район, большая парковка. Вся инфраструктура рядом, очень удобно. В
+                            общем, я в восторге, застройщику большое спасибо!!!
+                        </p>
+                    </article>
+
+                    <a href="#!" class="review-all-btn">
+                        Смотреть все отзывы
+                        <span><img src="./img/arrow-rewiew.svg" alt="arrow" class="btn-ar"></span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- КОНСУЛЬТАЦИЯ + КОНТАКТЫ -->
+        <section class="consultation" id="contacts">
+            <div class="container">
+                <div class="consultation-inner">
+                    <div class="consultation-left">
+                        <h2 class="consultation-title">Получите бесплатную консультацию</h2>
+                        <p class="consultation-subtitle">Заполните свои данные и наш менеджер свяжется с вами в
+                            ближайшее время</p>
+
+                        <form action="#" method="post" class="consultation-form">
+                            <div class="consultation-inputs">
+                                <input type="text" name="name" placeholder="Ваше имя" class="consultation-input">
+                                <input type="tel" name="phone" placeholder="+7 (000)000-00-00"
+                                    class="consultation-input">
+                            </div>
+                            <button type="submit" class="consultation-btn">Получить консультацию</button>
+                        </form>
+                    </div>
+
+                    <div class="consultation-right">
+                        <img src="./img/contacts-img.jpg" alt="Интерьер" class="consultation-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-left">
+                    <a href="#header"><img src="./img/logo-moretta.svg" alt="logo" class="footer-logo"></a>
+                    <p>СК «Моретта»</p>
+                    <p>+7(XXX)XXX-XX-XX</p>
+                    <p>moretta@example.ru</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#!">Политика конфиденциальности</a>
+                    <a href="#!">Новости</a>
+                    <a href="#!">Акции</a>
+                    <a href="#!">Вопросы</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
